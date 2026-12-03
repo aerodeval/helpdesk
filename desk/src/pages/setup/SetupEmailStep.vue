@@ -143,16 +143,14 @@
         class="flex items-center justify-end gap-2"
       >
         <Button
-          size="md"
           :label="__('Set up later')"
           @click="confirmSkip = true"
         />
         <Button
+          v-if="setup.mailbox"
           variant="solid"
           theme="gray"
-          size="md"
           :label="__('Continue')"
-          :disabled="!setup.mailbox"
           @click="next()"
         />
       </div>
